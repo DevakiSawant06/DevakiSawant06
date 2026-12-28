@@ -12,11 +12,11 @@
 <br/>
 
 <!-- ─── Stats Badges ─── -->
-![Profile Views](https://komarev.com/ghpvc/?username=RAJ0026&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=DevakiSawant06&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)
 &nbsp;
-![GitHub Followers](https://img.shields.io/github/followers/RAJ0026?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b2e)
+![GitHub Followers](https://img.shields.io/github/followers/DevakiSawant06?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b2e)
 &nbsp;
-![GitHub Stars](https://img.shields.io/github/stars/RAJ0026?label=Total%20Stars&style=for-the-badge&color=7aa2f7&labelColor=1a1b2e)
+![GitHub Stars](https://img.shields.io/github/stars/DevakiSawant06?label=Total%20Stars&style=for-the-badge&color=7aa2f7&labelColor=1a1b2e)
 
 </div>
 
