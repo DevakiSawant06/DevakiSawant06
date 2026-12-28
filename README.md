@@ -5,3 +5,21 @@
 <br/>
 
 <div align="center">
+
+<!-- ─── Typing SVG Animation ─── -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=32&duration=3500&pause=1200&color=FFFFFF&background=0D111700&center=true&vCenter=true&width=1000&lines=Building+The+Future%2C+One+Commit+At+A+Time.;Software+Engineer.;Backend+Developer.;Problem+Solver.)](https://git.io/typing-svg)
+
+<br/>
+
+<!-- ─── Stats Badges ─── -->
+![Profile Views](https://komarev.com/ghpvc/?username=RAJ0026&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)
+&nbsp;
+![GitHub Followers](https://img.shields.io/github/followers/RAJ0026?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b2e)
+&nbsp;
+![GitHub Stars](https://img.shields.io/github/stars/RAJ0026?label=Total%20Stars&style=for-the-badge&color=7aa2f7&labelColor=1a1b2e)
+
+</div>
+
+<br/>
+
+---
